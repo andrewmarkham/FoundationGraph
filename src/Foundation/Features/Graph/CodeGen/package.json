@@ -1,0 +1,20 @@
+{
+  "name": "codegen",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@0no-co/graphqlsp": "^1.15.2",
+    "@graphql-codegen/c-sharp-operations": "^3.2.0",
+    "@graphql-codegen/cli": "^6.1.1",
+    "@graphql-codegen/schema-ast": "^5.0.0",
+    "@parcel/watcher": "^2.5.6",
+    "typescript": "^5.9.3"
+  }
+}

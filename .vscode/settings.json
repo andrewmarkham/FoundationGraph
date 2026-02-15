@@ -1,0 +1,4 @@
+{
+  "typescript.tsdk": "src/CodeGen/node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
